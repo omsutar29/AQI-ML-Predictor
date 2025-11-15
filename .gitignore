@@ -1,0 +1,73 @@
+# Data files (usually too large for GitHub)
+data/**/*.xlsx
+data/**/*.h5
+data/**/*.nc4
+data/**/*.nc
+
+# Output files (generated files)
+output/**/*.csv
+output/**/*.png
+output/**/*.jpg
+output/**/*.pdf
+
+# Generated files in notebooks directory
+notebooks/*.csv
+notebooks/*.png
+notebooks/*.jpg
+notebooks/*.pdf
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Environment files
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.conda/
+
+# Anaconda/Conda
+anaconda_projects/
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE files
+.vscode/
+.idea/
+.virtual_documents/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Model files (if you save models)
+*.pkl
+*.joblib
+models/
+checkpoints/
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+~$*
+
